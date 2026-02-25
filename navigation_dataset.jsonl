@@ -1,0 +1,579 @@
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to the sign in screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-in\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen login<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-in\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI want to sign in<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-in\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow me the sign in page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-in\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to login screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-in\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nLog me in<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-in\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen sign in<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-in\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI need to sign in<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-in\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to login<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-in\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow login<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-in\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nSign in please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-in\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere do I log in?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-in\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the sign in screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-in\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to login<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-in\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI'd like to sign in<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-in\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to sign in<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-in\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow sign in screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-in\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNeed to log in<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-in\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the login page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-in\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to the login screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-in\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to sign up<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-up\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen registration<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-up\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI want to create an account<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-up\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow me the sign up page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-up\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to sign up screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-up\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nRegister please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-up\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen sign up<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-up\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI need to register<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-up\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to sign up<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-up\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow registration<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-up\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nCreate account<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-up\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere do I sign up?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-up\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the sign up screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-up\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to registration<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-up\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI'd like to create an account<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-up\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to sign up<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-up\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow sign up screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-up\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNeed to register<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-up\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the registration page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-up\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to the sign up screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/sign-up\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen register<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to register<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow register screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI want to register<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to register<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nRegistration page please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to register<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen registration flow<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the register screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere can I register?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nRegister new account<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the register screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to registration<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow registration<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI need to register an account<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to the register page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen register screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGet me to register<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow register<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nRegistration please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow registration success<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register-success\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen register success screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register-success\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to register success<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register-success\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to registration success<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register-success\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nRegistration complete screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register-success\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow me the success page after registering<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register-success\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to register success<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register-success\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen success after sign up<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register-success\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere is the registration success screen?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register-success\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the success screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register-success\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nRegistration success page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register-success\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to registration success screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register-success\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen registration success<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register-success\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to register success screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register-success\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow registration complete<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register-success\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nSuccess screen after registering<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register-success\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen register success page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register-success\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to success after registration<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register-success\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow success after sign up<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register-success\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nRegistration success please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/register-success\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI forgot my password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/forgot-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen forgot password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/forgot-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to reset password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/forgot-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow forgot password screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/forgot-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to forgot password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/forgot-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nReset my password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/forgot-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI need to reset my password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/forgot-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere do I reset password?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/forgot-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen reset password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/forgot-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow reset password screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/forgot-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nForgot password please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/forgot-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to forgot password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/forgot-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to the forgot password page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/forgot-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the forgot password screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/forgot-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nHelp me reset my password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/forgot-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to reset password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/forgot-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the forgot password screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/forgot-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nPassword reset page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/forgot-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen forgot password screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/forgot-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to password reset<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/forgot-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen new password screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to new password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow me where to enter my new password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to set new password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNew password page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI need to enter my new password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to new password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen set new password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow new password screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere do I set my new password?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nSet new password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to new password screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to the new password screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen new password page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the new password form<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nEnter new password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNew password screen please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the new password screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to set new password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow new password form<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen verify email<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/verify-email\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to email verification<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/verify-email\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow verify email screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/verify-email\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to verify email<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/verify-email\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI need to verify my email<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/verify-email\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nVerify my email<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/verify-email\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere do I verify my email?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/verify-email\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen email verification<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/verify-email\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow email verification screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/verify-email\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to verify email<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/verify-email\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nVerify email please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/verify-email\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to the verify email screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/verify-email\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the verify email page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/verify-email\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the verification screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/verify-email\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nEmail verification page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/verify-email\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to email verification<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/verify-email\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen verify email screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/verify-email\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow verify email<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/verify-email\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGet me to email verification<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/verify-email\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nVerification screen please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/verify-email\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow me onboarding<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/onboarding\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen onboarding<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/onboarding\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to onboarding<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/onboarding\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to onboarding screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/onboarding\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI want to see the intro<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/onboarding\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nStart onboarding<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/onboarding\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the onboarding flow<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/onboarding\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the onboarding screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/onboarding\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to onboarding<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/onboarding\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere is onboarding?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/onboarding\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOnboarding please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/onboarding\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to the onboarding screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/onboarding\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow onboarding screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/onboarding\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to onboarding<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/onboarding\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen onboarding flow<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/onboarding\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nIntro or welcome screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/onboarding\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow welcome screens<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/onboarding\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen onboarding page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/onboarding\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGet me to onboarding<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/onboarding\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the intro screens<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/onboarding\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow my decks<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/my-decks\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen my decks<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/my-decks\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to my decks<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/my-decks\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to my decks<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/my-decks\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI want to see my decks<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/my-decks\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow me my decks<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/my-decks\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the decks list<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/my-decks\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to my decks<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/my-decks\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere are my decks?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/my-decks\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nMy decks please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/my-decks\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to the decks screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/my-decks\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow decks<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/my-decks\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to decks<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/my-decks\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen my decks screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/my-decks\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nList my decks<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/my-decks\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the decks list<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/my-decks\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen decks<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/my-decks\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGet me to my decks<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/my-decks\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nDecks screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/my-decks\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the my decks page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/my-decks\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen a set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow me a set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to my set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to a set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI want to see a set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere is my set?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nSet please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the set screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to the set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen set screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nView my set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow a flashcard set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGet me to a set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nSet screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen flashcard set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow me the cards in this set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set/flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen flashcards in the set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set/flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to the set flashcards<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set/flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to set flashcards<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set/flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow cards in set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set/flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI want to see the cards<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set/flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen set cards<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set/flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to set flashcards<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set/flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere are the flashcards for this set?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set/flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nSet cards please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set/flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow flashcards<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set/flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to cards in set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set/flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the flashcard list<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set/flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to the set cards<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set/flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the cards in this set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set/flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nView set flashcards<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set/flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen set flashcard screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set/flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGet me to the set cards<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set/flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nFlashcards in set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set/flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow set cards<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/set/flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nSearch for sets<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/search-sets\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen search sets<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/search-sets\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to search sets<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/search-sets\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow search sets<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/search-sets\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to search sets<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/search-sets\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI want to search sets<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/search-sets\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen set search<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/search-sets\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to search sets<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/search-sets\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere do I search sets?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/search-sets\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nSearch sets please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/search-sets\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the search sets screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/search-sets\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to set search<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/search-sets\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen search sets screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/search-sets\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nFind sets<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/search-sets\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow set search<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/search-sets\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nSearch sets screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/search-sets\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the search sets page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/search-sets\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGet me to search sets<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/search-sets\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow search for sets<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/search-sets\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to search sets<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/search-sets\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow my notes<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/notes\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen notes<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/notes\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to notes<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/notes\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to notes<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/notes\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI want to see my notes<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/notes\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow notes<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/notes\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the notes tab<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/notes\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to notes<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/notes\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere are my notes?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/notes\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNotes please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/notes\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the notes screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/notes\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to notes tab<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/notes\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen notes screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/notes\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nList my notes<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/notes\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow notes list<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/notes\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNotes tab<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/notes\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen notes page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/notes\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGet me to notes<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/notes\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNotes screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/notes\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to the notes screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/notes\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen settings<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/settings\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow settings<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/settings\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to settings<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/settings\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to settings<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/settings\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI want to see my account<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/settings\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow my account<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/settings\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen account<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/settings\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to settings<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/settings\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere are settings?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/settings\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nSettings please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/settings\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the settings screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/settings\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to account<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/settings\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen settings screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/settings\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nAccount settings<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/settings\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow account<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/settings\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the account tab<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/settings\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGet me to settings<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/settings\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nAccount please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/settings\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to account<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/settings\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the account screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/settings\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nStart review<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen review time<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to review<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow review time<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to review<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI want to review my cards<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the review tab<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to review time<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere do I review?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nReview please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the review screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to review tab<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen review<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nDo a review<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow review<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nReview tab<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen review time screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGet me to review<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nReview screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to the review tab<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen review flashcard<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow review flashcard screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to review a flashcard<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to review flashcard<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nStart reviewing a card<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the review card screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to review flashcard<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere do I review a card?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nReview flashcard please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the review card screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to review card<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen review card<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nReview a flashcard<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow review card<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen review flashcard screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGet me to review flashcard<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nReview card screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to review flashcard<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow review flashcard<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen card review<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nStart quiz<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/quiz-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen quiz time<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/quiz-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to quiz<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/quiz-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow quiz<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/quiz-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to quiz time<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/quiz-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI want to take a quiz<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/quiz-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the quiz screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/quiz-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to quiz<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/quiz-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere is the quiz?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/quiz-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nQuiz please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/quiz-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the quiz screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/quiz-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to quiz<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/quiz-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen quiz<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/quiz-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake a quiz<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/quiz-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow quiz time<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/quiz-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nQuiz screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/quiz-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen quiz time screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/quiz-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGet me to quiz<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/quiz-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to the quiz screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/quiz-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow quiz time screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/quiz-time\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nCreate a new set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen new set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to create a set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow new set screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to new set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI want to make a new set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen create set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to new set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere do I create a set?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNew set please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the new set screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to create set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen new set screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nMake a new set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow create set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNew set screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the new set page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGet me to new set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nCreate set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to new set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-set\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nCreate a flashcard<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen create flashcard<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to create flashcard<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow create flashcard screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to create flashcard<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI want to add a flashcard<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen add flashcard<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to create flashcard<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere do I create a flashcard?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nCreate flashcard please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the create flashcard screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to add flashcard<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen create flashcard screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nAdd a flashcard<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow add flashcard<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nCreate flashcard screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the create flashcard page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGet me to create flashcard<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nMake a flashcard<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to create flashcard<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nAdd a new card<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-card\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen new card<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-card\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to new card<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-card\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow new card screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-card\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to new card<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-card\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI want to create a new card<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-card\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen create new card<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-card\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to new card<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-card\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere do I add a new card?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-card\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNew card please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-card\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the new card screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-card\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to add card<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-card\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen new card screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-card\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nCreate a new card<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-card\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow add new card<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-card\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNew card screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-card\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the new card page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-card\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGet me to new card<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-card\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nAdd new card<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-card\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to new card<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/new-card\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nCreate flashcard directly<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard-directly\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen create flashcard directly<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard-directly\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to create flashcard directly<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard-directly\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow create flashcard directly screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard-directly\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to create flashcard directly<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard-directly\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI want to create a flashcard without a set<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard-directly\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen quick create flashcard<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard-directly\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to create flashcard directly<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard-directly\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere do I create a flashcard directly?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard-directly\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nCreate directly please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard-directly\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the direct flashcard creation screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard-directly\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to direct flashcard create<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard-directly\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen direct flashcard creation<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard-directly\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nQuick create flashcard<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard-directly\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow direct create flashcard<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard-directly\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nCreate flashcard directly screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard-directly\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the create flashcard directly page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard-directly\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGet me to create flashcard directly<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard-directly\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nDirect flashcard creation<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard-directly\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to create flashcard directly<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/create-flashcard-directly\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen processing<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/processing\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow processing screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/processing\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to processing<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/processing\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to processing<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/processing\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere is the processing screen?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/processing\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nProcessing please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/processing\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the processing screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/processing\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen processing screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/processing\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to processing<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/processing\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow processing<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/processing\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to processing screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/processing\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the processing page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/processing\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGet me to processing<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/processing\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nProcessing screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/processing\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to processing<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/processing\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow processing page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/processing\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the processing screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/processing\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nProcessing page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/processing\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere is processing?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/processing\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nDisplay processing<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/processing\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen personal info<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/personal-info\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow my personal info<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/personal-info\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to personal info<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/personal-info\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to personal info<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/personal-info\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI want to edit my profile<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/personal-info\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen profile info<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/personal-info\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to personal info<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/personal-info\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere do I edit my personal info?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/personal-info\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nPersonal info please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/personal-info\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the personal info screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/personal-info\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to profile<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/personal-info\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen personal info screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/personal-info\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nEdit my info<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/personal-info\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow personal info<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/personal-info\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nPersonal info screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/personal-info\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the personal info page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/personal-info\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGet me to personal info<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/personal-info\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nProfile info<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/personal-info\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to personal info<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/personal-info\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nChange my password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/change-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen change password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/change-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to change password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/change-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow change password screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/change-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to change password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/change-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI want to change my password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/change-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the change password screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/change-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to change password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/change-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere do I change my password?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/change-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nChange password please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/change-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the change password screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/change-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to change password screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/change-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen change password screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/change-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nUpdate my password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/change-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow change password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/change-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nChange password screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/change-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the change password page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/change-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGet me to change password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/change-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nPassword change<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/change-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to change password<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/change-password\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nDelete my account<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen delete account<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to delete account<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow delete account screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to delete account<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI want to delete my account<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the delete account screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to delete account<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere do I delete my account?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nDelete account please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the delete account screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to delete account screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen delete account screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nRemove my account<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow delete account<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nDelete account screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the delete account page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGet me to delete account<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nAccount deletion<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to delete account<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nVerify account deletion<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account-verify\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen delete account verify<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account-verify\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to delete account verification<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account-verify\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow delete account verify screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account-verify\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to delete account verify<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account-verify\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI need to confirm account deletion<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account-verify\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the verification for account delete<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account-verify\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to delete account verify<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account-verify\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere do I verify account deletion?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account-verify\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nVerify deletion please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account-verify\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the delete account verify screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account-verify\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to deletion verification<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account-verify\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen delete account verify screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account-verify\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nConfirm account deletion<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account-verify\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow delete account verify<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account-verify\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nDelete account verify screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account-verify\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the delete account verify page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account-verify\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGet me to delete account verify<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account-verify\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nAccount deletion verification<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account-verify\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to delete account verify<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/delete-account-verify\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow review complete<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-complete\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen review complete<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-complete\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to review complete<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-complete\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to review complete screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-complete\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nReview done screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-complete\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the review complete screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-complete\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to review complete<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-complete\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere is the review complete screen?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-complete\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nReview complete please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-complete\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow review complete screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-complete\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to review complete<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-complete\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen review complete screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-complete\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nReview finished<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-complete\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow review done<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-complete\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nReview complete screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-complete\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the review complete page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-complete\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGet me to review complete<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-complete\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nReview finished screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-complete\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to review complete<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-complete\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen review complete<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-complete\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow my review answers<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-answers\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen review answers<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-answers\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to review answers<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-answers\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to review answers<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-answers\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nI want to see my review results<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-answers\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the review answers screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-answers\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to review answers<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-answers\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere are my review answers?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-answers\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nReview answers please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-answers\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the review answers screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-answers\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to review answers screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-answers\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen review answers screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-answers\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nSee review results<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-answers\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow review answers<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-answers\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nReview answers screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-answers\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the review answers page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-answers\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGet me to review answers<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-answers\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nReview results<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-answers\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to review answers<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-answers\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow review results<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/review-answers\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen Polaris preview<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/polaris-preview\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow Polaris preview<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/polaris-preview\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to Polaris preview<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/polaris-preview\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to Polaris preview<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/polaris-preview\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the Polaris preview screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/polaris-preview\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nNavigate to Polaris preview<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/polaris-preview\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nWhere is Polaris preview?<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/polaris-preview\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nPolaris preview please<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/polaris-preview\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow the Polaris preview screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/polaris-preview\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGo to Polaris preview screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/polaris-preview\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen Polaris preview screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/polaris-preview\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow Polaris preview<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/polaris-preview\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nPolaris preview screen<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/polaris-preview\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen the Polaris preview page<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/polaris-preview\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nGet me to Polaris preview<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/polaris-preview\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nDesign preview<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/polaris-preview\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nTake me to Polaris preview<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/polaris-preview\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nShow design preview<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/polaris-preview\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nOpen design preview<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/polaris-preview\"}<|eot_id|>"}
+{"text":"<|begin_of_text|><|start_header_id|>user<|end_header_id|>\n\nPolaris preview<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n{\"route\":\"/polaris-preview\"}<|eot_id|>"}
